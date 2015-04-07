@@ -4,14 +4,14 @@ La **semántica lingüística** es un subcampo de la  [semántica general](http:
  y de la  [lingüística](http://es.wikipedia.org/wiki/Ling%C3%BC%C3%ADstica) que estudia la codificación del significado dentro de las expresiones lingüísticas. Etimológicamente el término viene del  [griego](http://es.wikipedia.org/wiki/Griego_antiguo) semantikos, que quería decir 'significado relevante', derivada de sema, lo que significaba 'signo'.
 
 
-***Índice***  
-- 1 Semántica estructural
-  -  1.1 Términos relacionados con la semántica
-- 2 Significado y referencia
-  -  2.1 Sentido y referente
-  -  2.2 Denotación y connotación
-- 3 Véase también
-- 4 Referencias
+>***Índice***  
+>- 1 Semántica estructural
+ > -  1.1 Términos relacionados con la semántica
+>- 2 Significado y referencia
+  >-  2.1 Sentido y referente
+ > -  2.2 Denotación y connotación
+>- 3 Véase también
+>- 4 Referencias
 
 ##Semántica estructural
 Una lengua es un sistema convencional para la comunicación verbal, es decir, un sistema para transmitir mensajes convencionalmente codificados, que transmitan información o permitan interaccionar con otros individuos.
